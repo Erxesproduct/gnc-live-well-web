@@ -47,8 +47,8 @@ export const DELIVERY_ZONES: DeliveryZone[] = [
     id: 'store-pickup',
     name: { mn: 'Салбараас өөрөө авах', en: 'Flagship Store Pickup' },
     districts: {
-      mn: 'Шангри-Ла Молл / УИД / И-Март Хан-Уул салбарууд',
-      en: 'Shangri-La Mall, State Dept. Store, or Emart Khan-Uul',
+      mn: 'Урт цагаан GNC-003 / Гурван гал GNC-015 / Наадам Центр GNC-022',
+      en: 'Urt Tsagaan GNC-003, Gurvan Gal GNC-015, or Naadam Center GNC-022',
     },
     eta: { mn: '1 цагийн дараа бэлэн', en: 'Ready in 1 hour' },
     feeMnt: 0,

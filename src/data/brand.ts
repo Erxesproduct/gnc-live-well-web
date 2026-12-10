@@ -3,6 +3,8 @@ export type Locale = 'mn' | 'en';
 export const BRAND = {
   name: 'GNC Live Well',
   country: 'Mongolia',
+  phone: '7227-7220',
+  email: 'info@gnc.mn',
   tagline: {
     mn: 'Эрүүл амьдралын шинжлэх ухаанч сонголт',
     en: 'Science-Backed Nutrition. Live Well Every Day.',
@@ -29,28 +31,78 @@ export const BRAND = {
   ],
   stores: [
     {
-      name: { mn: 'Шангри-Ла Молл салбар', en: 'Shangri-La Mall Flagship' },
+      code: 'GNC-003',
+      name: { mn: 'Урт цагаан салбар', en: 'Urt Tsagaan Branch' },
       address: {
-        mn: 'Сүхбаатар дүүрэг, Олимпийн гудамж 19А, 1-р давхар',
-        en: '19A Olympic St, Sukhbaatar District, 1F',
+        mn: 'Чингэлтэй дүүрэг, Жуулчны гудамж, Урт цагаан GNC-003',
+        en: 'Juulchin St, Chingeltei District, Urt Tsagaan GNC-003',
+      },
+      hours: '10:00 – 20:30',
+    },
+    {
+      code: 'GNC-015',
+      name: { mn: 'Гурван гал салбар', en: 'Gurvan Gal Branch' },
+      address: {
+        mn: 'Хан-Уул дүүрэг, Гурван гал худалдааны төв GNC-015',
+        en: 'Gurvan Gal Shopping Center, Khan-Uul District GNC-015',
       },
       hours: '10:00 – 21:00',
     },
     {
-      name: { mn: 'Улсын Их Дэлгүүр салбар', en: 'State Department Store' },
+      code: 'GNC-022',
+      name: { mn: 'Наадам Центр салбар', en: 'Naadam Center Branch' },
       address: {
-        mn: 'Чингэлтэй дүүрэг, Энхтайвны өргөн чөлөө, 1-р давхар',
-        en: 'Peace Avenue, Chingeltei District, 1F',
+        mn: 'Хан-Уул дүүрэг, Наадам Центр 1-р давхар GNC-022',
+        en: 'Naadam Center 1F, Khan-Uul District GNC-022',
       },
-      hours: '09:30 – 21:30',
+      hours: '10:00 – 21:00',
+    },
+  ],
+  broadcasts: [
+    {
+      id: 'winter-sale',
+      tag: { mn: 'ШУУД ЗАРЛАЛ', en: 'LIVE PROMO' },
+      title: {
+        mn: 'Өвлийн дархлаа & Спорт багц 20% хүртэл хямдарлаа',
+        en: 'Up to 20% Off Winter Immunity & Sports Essentials',
+      },
+      summary: {
+        mn: 'Mega Men, Whey 2.0, Premier Collagen болон Vitamin D-3 бүтээгдэхүүнүүд хязгаартай хугацаанд хямдралтай.',
+        en: 'Limited-time savings on Mega Men, Whey 2.0, Premier Collagen, and Vitamin D-3.',
+      },
+      href: '/products?sale=true',
+      external: false,
+      cta: { mn: 'Хямдрал үзэх', en: 'Shop Sale' },
     },
     {
-      name: { mn: 'И-Март Хан-Уул салбар', en: 'Emart Khan-Uul Branch' },
-      address: {
-        mn: 'Хан-Уул дүүрэг, Чингисийн өргөн чөлөө, 1-р давхар',
-        en: 'Chinggis Avenue, Khan-Uul District, 1F',
+      id: 'new-drop',
+      tag: { mn: 'ШИНЭ ИРЭЛТ', en: 'THE DROP' },
+      title: {
+        mn: 'Beyond Raw® LIT V2 & Creatine HCl 189 шинээр ирлээ',
+        en: 'Beyond Raw® LIT V2 & Creatine HCl 189 Now in Stock',
       },
-      hours: '09:00 – 22:00',
+      summary: {
+        mn: 'Бэлтгэлийн эрч хүч, хүч чадлыг дээд түвшинд хүргэх GNC-ийн шилдэг цувралууд Монголд.',
+        en: 'Clinical-dose pre-workout and high-absorption creatine freshly restocked in Ulaanbaatar.',
+      },
+      href: '/products?category=sports',
+      external: false,
+      cta: { mn: 'Спорт ангилал', en: 'Explore Sports' },
+    },
+    {
+      id: 'yt-broadcast',
+      tag: { mn: 'ВИДЕО НЭВТРҮҮЛЭГ', en: 'BROADCAST' },
+      title: {
+        mn: 'GNC Live Well — Хоол тэжээлийн зөвлөгөө & шинэ бичлэгүүд',
+        en: 'GNC Live Well — Nutrition Guides & Official Broadcasts',
+      },
+      summary: {
+        mn: 'Аминдэм, уургийг хэрхэн зөв хослуулж хэрэглэх талаар албан ёсны YouTube сувгаас үзээрэй.',
+        en: 'Watch expert supplement guides, workout nutrition tips, and product breakdowns on @gnc.',
+      },
+      href: 'https://www.youtube.com/@gnc',
+      external: true,
+      cta: { mn: 'YouTube үзэх', en: 'Watch on YouTube' },
     },
   ],
 } as const;

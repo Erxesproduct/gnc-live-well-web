@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
 import { Plus_Jakarta_Sans } from 'next/font/google';
+import { StoreProvider } from '@/context/StoreContext';
+import { SiteHeader } from '@/components/SiteHeader';
+import { SiteFooter } from '@/components/SiteFooter';
 import './globals.css';
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -11,7 +14,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: 'GNC Live Well Mongolia — Vitamins, Supplements & Sports Nutrition',
   description:
-    'Official GNC Live Well Mongolia e-Commerce storefront. Authentic vitamins, sports nutrition, collagen, and daily wellness with QPay checkout, eBarimt receipts, and Ulaanbaatar delivery.',
+    'Official GNC Live Well Mongolia e-Commerce storefront. Vitamins, protein, collagen, QPay checkout, eBarimt receipts, and Ulaanbaatar delivery.',
 };
 
 export default function RootLayout({
@@ -21,8 +24,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="mn" className={plusJakarta.variable}>
-      <body className="min-h-screen bg-white text-[#111317] antialiased">
-        {children}
+      <body className="flex min-h-screen flex-col bg-white text-[#111317] antialiased">
+        <StoreProvider>
+          <SiteHeader />
+          <div className="flex-1">{children}</div>
+          <SiteFooter />
+        </StoreProvider>
       </body>
     </html>
   );
