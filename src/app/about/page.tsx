@@ -23,18 +23,18 @@ export default function AboutPage() {
   return (
     <main>
       {/* Hero */}
-      <section className="bg-[#F7F7F5] py-14 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <section className="hero-mesh py-14 text-white lg:py-20">
+        <div className="mx-auto max-w-[1480px] px-5 sm:px-8 lg:px-10">
           <div className="max-w-3xl">
-            <span className="text-xs font-extrabold tracking-wider text-[#D91E2A] uppercase">
+            <span className="text-xs font-extrabold tracking-wider text-red-400 uppercase">
               {locale === 'mn' ? 'Бидний тухай · 1935 оноос хойш' : 'About Us · Est. 1935'}
             </span>
-            <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-zinc-950 sm:text-5xl">
+            <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               {locale === 'mn'
                 ? 'GNC Live Well Mongolia — Эрүүл амьдралын найдвартай түнш'
                 : 'GNC Live Well Mongolia — Trusted Science-Backed Nutrition'}
             </h1>
-            <p className="mt-5 text-base leading-relaxed text-zinc-600 sm:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-zinc-300 sm:text-lg">
               {locale === 'mn'
                 ? '1935 онд АНУ-ын Питтсбург хотод байгуулагдсан GNC нь дэлхий даяар эрүүл мэндийн хүнсний нэмэлт, аминдэм, спорт уургийн салбарт тэргүүлэгч брэнд юм. Бид Монголын хэрэглэгчдэд АНУ-аас албан ёсны зөвшөөрөлтэй, чанарын хатуу хяналттай бүтээгдэхүүнийг шууд хүргэж байна.'
                 : 'Founded in 1935 in Pittsburgh, USA, GNC is a global leader in vitamins, supplements, and sports nutrition. GNC Live Well Mongolia brings 100% authentic, GMP-certified US formulas directly to customers across Ulaanbaatar and Mongolia.'}
@@ -44,7 +44,7 @@ export default function AboutPage() {
       </section>
 
       {/* Core Standards */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <section className="mx-auto max-w-[1480px] px-5 py-14 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <div className="rounded-3xl border border-zinc-200 bg-white p-6">
             <ShieldCheck className="h-7 w-7 text-[#D91E2A]" />
@@ -85,8 +85,8 @@ export default function AboutPage() {
       </section>
 
       {/* Delivery Zones */}
-      <section className="border-y border-zinc-200 bg-[#F7F7F5] py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <section className="border-y border-zinc-200 bg-white py-14">
+        <div className="mx-auto max-w-[1480px] px-5 sm:px-8 lg:px-10">
           <h2 className="text-2xl font-extrabold tracking-tight text-zinc-950">
             {locale === 'mn' ? 'Хүргэлтийн бүс ба тариф' : 'Delivery Zones & Fees'}
           </h2>
@@ -124,7 +124,7 @@ export default function AboutPage() {
       </section>
 
       {/* Flagship Stores & Contact */}
-      <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <section className="mx-auto max-w-[1480px] px-5 py-14 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h2 className="text-2xl font-extrabold tracking-tight text-zinc-950">

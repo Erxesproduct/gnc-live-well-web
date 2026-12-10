@@ -24,7 +24,7 @@ export interface Product {
   priceMnt: number;
   compareAtMnt?: number;
   servings: string;
-  form: 'bottle' | 'tub' | 'dropper';
+  imageUrl: string;
   accent: string;
   badge?: { mn: string; en: string };
   benefits: { mn: string[]; en: string[] };
@@ -41,7 +41,7 @@ export const CATEGORIES: Category[] = [
   { id: 'herbal', name: { mn: 'Ургамлын ханд', en: 'Herbal & Natural' } },
   { id: 'weight', name: { mn: 'Жин менежмент', en: 'Weight Management' } },
   { id: 'omega', name: { mn: 'Омега, Зүрх & Тархи', en: 'Omega & Brain' } },
-  { id: 'wellness', name: { mn: 'Хоол боловсруулах & Нойр', en: 'Digestion & Sleep' } },
+  { id: 'wellness', name: { mn: 'Хүүхэд & Өдөр тутмын', en: 'Kids & Daily Care' } },
 ];
 
 export const PRODUCTS: Product[] = [
@@ -60,7 +60,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 169000,
     compareAtMnt: 199000,
     servings: '25 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/4cdb9757-e691-45df-b3fe-d6629a0e8e88.png',
     accent: '#D91E2A',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -85,7 +85,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 215000,
     compareAtMnt: 245000,
     servings: '28 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/7e1782bc-290a-4f66-9aee-a09f5cdbfb57.jpg',
     accent: '#7C2D12',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -109,7 +109,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 229000,
     servings: '16 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/19f7f196-e9ee-47d0-b15f-e4cb515b7e4b.png',
     accent: '#18181B',
     benefits: {
       mn: ['50г уураг + 1340 ккал', 'BCAA ба креатин нэмэлттэй', 'Жин нэмэхэд хамгийн үр дүнтэй'],
@@ -133,7 +133,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 159000,
     compareAtMnt: 185000,
     servings: '30 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/0350b55b-ba66-410f-bc01-5466849d3401.png',
     accent: '#E11D48',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -143,6 +143,30 @@ export const PRODUCTS: Product[] = [
     inStock: true,
     rating: 4.9,
     reviews: 112,
+  },
+  {
+    id: 'gnc-amp-wheybolic',
+    sku: 'GNC-AMP-WHB',
+    category: 'sports',
+    name: 'GNC AMP Wheybolic™ Power Protein',
+    nameMn: 'GNC AMP Wheybolic™ Хүчний уураг',
+    subtitle: { mn: '25 уулт · 40г уураг · 15г EAA', en: '25 Servings · 40g Protein · 15g EAA' },
+    description: {
+      mn: 'Хүчний бэлтгэлийн гүйцэтгэлийг 30% хүртэл нэмэгдүүлэх клиник баталгаатай 40г уураг + Лейцин агуулсан дээд зэргийн уураг.',
+      en: 'Clinically proven power protein with 40g ultra-pure whey and 15g EAAs for strength and stamina.',
+    },
+    priceMnt: 239000,
+    servings: '25 servings',
+    imageUrl: 'https://cdn.zochil.shop/91abd1c9-1f0f-435b-9081-c418a2d30f18.jpg',
+    accent: '#B91C1C',
+    badge: { mn: 'Pro Series', en: 'Pro Series' },
+    benefits: {
+      mn: ['40г уураг + 15г амин хүчил', 'Хүч, тэсвэрийг клиникээр баталсан', 'Хурдан шингэцтэй'],
+      en: ['40g protein + 15g EAAs', 'Clinically proven strength boost', 'Rapid absorption'],
+    },
+    inStock: true,
+    rating: 4.9,
+    reviews: 94,
   },
   {
     id: 'gnc-creatine-monohydrate',
@@ -157,7 +181,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 89000,
     servings: '50 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/122dca42-5aa4-4f8c-b9ad-8bcbb6045841.jpg',
     accent: '#111317',
     benefits: {
       mn: ['100% цэвэр, нэмэлт чихэргүй', 'Хүч ба тэсвэрийг нэмэгдүүлнэ', 'Уурагтай холиход хялбар'],
@@ -180,7 +204,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 148000,
     servings: '120 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/d47ae404-35d9-4eaa-b15c-efde231bf146.jpg',
     accent: '#B91C1C',
     badge: { mn: 'Шинэ', en: 'New' },
     benefits: {
@@ -204,7 +228,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 112000,
     servings: '90 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/c88e1c69-2630-470c-8f50-8fa7e8b7043c.jpg',
     accent: '#334155',
     benefits: {
       mn: ['Бэлтгэлийн дараах булчингийн сэргээлт', 'Амтгүй тул дурын ундаатай холино', '90 удаагийн хэрэглээ'],
@@ -230,7 +254,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 119000,
     compareAtMnt: 142000,
     servings: '45 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/f6e04c67-338d-42d7-bb60-2aa669af0d1b.jpg',
     accent: '#1D4ED8',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -254,7 +278,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 179000,
     servings: '90 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/564ca729-8d75-40da-a7f2-5b3fce855757.jpg',
     accent: '#2563EB',
     benefits: {
       mn: ['Бүтэн 3 сарын хэрэглээ', 'Илчлэг шатаалт ба бодисын солилцоо', '39 төрлийн аминдэм, эрдэс'],
@@ -278,7 +302,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 119000,
     compareAtMnt: 139000,
     servings: '45 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/58dd7d99-a85f-40e6-937b-b5b42c4b036b.jpg',
     accent: '#BE185D',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -302,7 +326,8 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 109000,
     servings: '60 days',
-    form: 'bottle',
+    imageUrl:
+      'https://ai-image.zochil.dev/21738/8218662745085_b5d8e100-4ce7-4e20-b81d-e793d34e4818.png',
     accent: '#EC4899',
     benefits: {
       mn: ['Фолийн хүчил 1000мкг + Төмөр', 'Ясны хөгжилд шаардлагатай кальци', '60 хоногийн иж бүрэн хэрэглээ'],
@@ -311,29 +336,6 @@ export const PRODUCTS: Product[] = [
     inStock: true,
     rating: 5.0,
     reviews: 108,
-  },
-  {
-    id: 'gnc-milestones-teen',
-    sku: 'GNC-TEN-120',
-    category: 'multivitamins',
-    name: 'GNC Milestones® Teen Multivitamin (12–17)',
-    nameMn: 'GNC Milestones® Өсвөр насны мултивитамин (12–17)',
-    subtitle: { mn: '120 шахмал · Өсөлт, ой тогтоолт, дархлаа', en: '120 Caplets · Growth & Focus' },
-    description: {
-      mn: '12–17 насны өсвөр насны хүүхдийн өсөлт хөгжилт, хичээлийн ачаалал, дархлаа болон арьсны эрүүл мэндийг дэмжинэ.',
-      en: 'Specifically formulated for teens 12–17 to support growth, energy, clear skin, and immune defense.',
-    },
-    priceMnt: 95000,
-    servings: '60 days',
-    form: 'bottle',
-    accent: '#0D9488',
-    benefits: {
-      mn: ['Өсөлт ба ясны хөгжлийг дэмжинэ', 'Хичээлийн анхаарал, эрч хүч', 'Дархлаа дэмжих C, D3, Цайр'],
-      en: ['Supports healthy teen growth', 'Daily energy & school focus', 'Immunity with C, D3 & Zinc'],
-    },
-    inStock: true,
-    rating: 4.9,
-    reviews: 77,
   },
   {
     id: 'gnc-vitamin-d3-5000',
@@ -349,7 +351,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 69000,
     compareAtMnt: 84000,
     servings: '180 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/dd6eb1a3-9de4-4944-840e-e6ba77806390.jpg',
     accent: '#D97706',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -373,7 +375,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 49000,
     servings: '100 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/d822814d-e327-45b9-8573-4b95b7dff585.jpg',
     accent: '#0284C7',
     benefits: {
       mn: ['Дархлааг хурдан дэмжинэ', 'Арьс, үсний эрүүл мэндэд тустай', '100 хоногийн хэрэглээ'],
@@ -399,7 +401,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 139000,
     compareAtMnt: 165000,
     servings: '28 servings',
-    form: 'tub',
+    imageUrl: 'https://cdn.zochil.shop/c2398310-a9fc-4bc0-9738-967d92ffca0a.png',
     accent: '#DB2777',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -423,7 +425,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 84000,
     servings: '30 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/f46aa78d-4425-492f-b8ac-885b7b8279b4.jpg',
     accent: '#9333EA',
     benefits: {
       mn: ['Үс уналтыг багасгаж ургалт дэмжинэ', 'Лютеин арьсны чийгийг хадгална', 'Хумсыг бэхжүүлнэ'],
@@ -449,7 +451,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 98000,
     compareAtMnt: 115000,
     servings: '60 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/87d913f2-712b-468e-99d6-6583ffcbb1d6.jpg',
     accent: '#15803D',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -473,7 +475,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 89000,
     servings: '60 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/f0a7a5c6-30aa-465b-abd8-e3b99c44c255.jpg',
     accent: '#166534',
     benefits: {
       mn: ['Стресс ба ядаргааг бууруулна', 'Тайван нойр ба анхаарал дэмжинэ', '100% ургамлын гаралтай'],
@@ -496,7 +498,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 105000,
     servings: '100 servings',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/3f37a382-54b6-49f5-8242-4b5ac147b0f7.jpg',
     accent: '#9F1239',
     benefits: {
       mn: ['Бөөр, давсагны эрүүл мэндийг дэмжинэ', 'Антиоксидант үйлчилгээтэй', '100 удаагийн хэрэглээ'],
@@ -522,7 +524,7 @@ export const PRODUCTS: Product[] = [
     priceMnt: 99000,
     compareAtMnt: 119000,
     servings: '31 servings',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/2ce567b1-285d-464b-b72c-74bbe8b58829.jpg',
     accent: '#EA580C',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
@@ -546,7 +548,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 124000,
     servings: '45 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/09ac6727-e93d-4ab4-a1a0-c98eba2d8405.jpg',
     accent: '#DC2626',
     benefits: {
       mn: ['Биеийн галбир ба өөхний тэнцвэр', 'Бодисын солилцоог дэмжинэ', '45 хоногийн хэрэглээ'],
@@ -559,29 +561,29 @@ export const PRODUCTS: Product[] = [
 
   // --- OMEGA, HEART & BRAIN ---
   {
-    id: 'gnc-triple-strength-fish-oil',
-    sku: 'GNC-TSFO-120',
+    id: 'gnc-cod-liver-oil-90',
+    sku: 'GNC-CLO-090',
     category: 'omega',
-    name: 'Triple Strength Fish Oil 1000mg',
-    nameMn: 'Гурвалсан хүчтэй Омега-3 Загасны тос',
-    subtitle: { mn: '120 капсул · EPA 734мг + DHA 266мг', en: '120 Softgels · 1000mg EPA/DHA' },
+    name: 'GNC Cod Liver Oil - 90 Softgels',
+    nameMn: 'Сагамхайн элэгний тос (Омега + A & D)',
+    subtitle: { mn: '90 зөөлөн капсул · Омега-3 + Аминдэм A & D', en: '90 Softgels · Omega-3 + Vitamins A & D' },
     description: {
-      mn: 'Зүрх судас, тархи, нүд болон үе мөчийг дэмжих өндөр тунтай, мөнгөн уснаас бүрэн цэвэршүүлсэн Омега-3.',
-      en: 'Enteric-coated 1000mg EPA/DHA Omega-3 purified from mercury with zero fishy aftertaste.',
+      mn: 'Зүрх судас, нүдний хараа, дархлаа болон ясны эрүүл мэндийг зэрэг дэмжих байгалийн сагамхайн элэгний цэвэр тос.',
+      en: 'Purified Cod Liver Oil rich in Omega-3 fatty acids plus Vitamins A and D for heart, eye, and immune health.',
     },
-    priceMnt: 149000,
-    compareAtMnt: 175000,
-    servings: '120 days',
-    form: 'bottle',
+    priceMnt: 92000,
+    compareAtMnt: 109000,
+    servings: '90 days',
+    imageUrl: 'https://cdn.zochil.shop/b2a890e0-61d3-42f1-bcba-8cf9142a0d9d.jpg',
     accent: '#0284C7',
     badge: { mn: 'Хямдрал', en: 'Sale' },
     benefits: {
-      mn: ['Зүрх судас, тархи, үе мөчний тэжээл', 'Загасны үнэр гаргахгүй бүрхүүл', '5 шаттай цэвэршүүлсэн'],
-      en: ['Heart, brain, eye & joint health', 'Enteric-coated, no fishy burps', 'Purified from heavy metals'],
+      mn: ['Омега-3 + Аминдэм A & D', 'Зүрх судас, нүд, дархлааг дэмжинэ', '90 хоногийн хэрэглээ'],
+      en: ['Omega-3 + Vitamins A & D', 'Supports heart, eyes & immunity', '90-day supply'],
     },
     inStock: true,
     rating: 4.9,
-    reviews: 181,
+    reviews: 121,
   },
   {
     id: 'gnc-brain-health-60',
@@ -596,7 +598,7 @@ export const PRODUCTS: Product[] = [
     },
     priceMnt: 118000,
     servings: '30 days',
-    form: 'bottle',
+    imageUrl: 'https://cdn.zochil.shop/93607210-07a3-44e2-b955-66292699ea7c.jpg',
     accent: '#4F46E5',
     benefits: {
       mn: ['Ой тогтоолт ба анхаарал сайжруулна', 'Оюуны ядаргаа бууруулна', 'Тархины цусан хангамж дэмжинэ'],
@@ -607,52 +609,53 @@ export const PRODUCTS: Product[] = [
     reviews: 69,
   },
 
-  // --- DIGESTION & SLEEP ---
+  // --- KIDS & DAILY CARE ---
   {
-    id: 'gnc-probiotic-25b',
-    sku: 'GNC-PRB-030',
+    id: 'gnc-kids-dha-gummy',
+    sku: 'GNC-KDH-060',
     category: 'wellness',
-    name: 'Probiotic Complex 25 Billion CFU',
-    nameMn: 'Пробиотик Комплекс 25 Тэрбум CFU',
-    subtitle: { mn: '30 капсул · Хоол боловсруулах & Дархлаа', en: '30 Capsules · Gut & Immune Health' },
+    name: 'GNC Kids DHA Omega Gummy',
+    nameMn: 'Хүүхдийн DHA Омега резинэн витамин',
+    subtitle: { mn: 'Хүүхдийн тархи, нүдний хөгжил · Жимсний амттай', en: 'Kids Brain & Eye Development · Gummies' },
     description: {
-      mn: 'Гэдэсний ашигтай бичил биетийг тэнцвэржүүлж, хоол боловсруулалтыг сайжруулах 25 тэрбум амьд бактеритай пробиотик.',
-      en: 'Multi-strain probiotic delivering 25 billion live cultures for digestive comfort and gut immunity.',
+      mn: 'Хүүхдийн тархи, ой тогтоолт болон харааны хөгжлийг дэмжих амттай DHA Омега-3 резинэн аминдэм.',
+      en: 'Delicious fruit-flavored DHA Omega-3 gummies supporting healthy brain and eye development in children.',
     },
-    priceMnt: 115000,
+    priceMnt: 79000,
     servings: '30 days',
-    form: 'bottle',
-    accent: '#15803D',
+    imageUrl: 'https://cdn.zochil.shop/e1135ab9-1a48-4051-b9e0-c91cf7a27b1c.jpg',
+    accent: '#0EA5E9',
+    badge: { mn: 'Хүүхдэд', en: 'Kids' },
     benefits: {
-      mn: ['25 тэрбум амьд бактери', 'Хоол боловсруулалтыг тэнцвэржүүлнэ', 'Хөргөгч шаардахгүй'],
-      en: ['25 billion live cultures', 'Supports digestive comfort', 'Shelf-stable potency'],
-    },
-    inStock: true,
-    rating: 4.8,
-    reviews: 92,
-  },
-  {
-    id: 'gnc-magnesium-250',
-    sku: 'GNC-MAG-090',
-    category: 'wellness',
-    name: 'Magnesium 250mg + Calm Sleep',
-    nameMn: 'Магни 250мг · Тайван нойр & Мэдрэл',
-    subtitle: { mn: '90 шахмал · Булчин ба нойрны чанар', en: '90 Caplets · Sleep & Nerve Support' },
-    description: {
-      mn: 'Мэдрэлийн ядаргаа тайлж, гүн нойрсолт болон булчингийн агшилтыг суллахад туслах өдөр тутмын магни.',
-      en: 'Essential magnesium supporting restful sleep, muscle relaxation, and nervous system balance.',
-    },
-    priceMnt: 72000,
-    servings: '90 days',
-    form: 'bottle',
-    accent: '#4338CA',
-    benefits: {
-      mn: ['Гүн, тайван нойрыг дэмжинэ', 'Булчин татах, ядрахаас сэргийлнэ', '90 хоногийн хэрэглээ'],
-      en: ['Promotes restful sleep', 'Relieves muscle tension', '90-day supply'],
+      mn: ['Тархи ба нүдний эрүүл хөгжил', 'Хүүхдийн дуртай жимсний амт', 'Цавуулаггүй, аюулгүй найрлага'],
+      en: ['Supports brain & eye growth', 'Kid-approved fruit taste', 'Gluten-free daily gummies'],
     },
     inStock: true,
     rating: 4.9,
-    reviews: 114,
+    reviews: 102,
+  },
+  {
+    id: 'gnc-eye-health-60',
+    sku: 'GNC-EYE-060',
+    category: 'wellness',
+    name: 'GNC Eye Health Formula - 60 Softgels',
+    nameMn: 'Нүдний тэжээл (Лютеин & Зеаксантин)',
+    subtitle: { mn: '60 капсул · Дэлгэцийн ядаргаа & Хараа', en: '60 Softgels · Lutein & Vision Support' },
+    description: {
+      mn: 'Дэлгэцийн цэнхэр туяанаас нүдийг хамгаалж, харааны тод байдлыг дэмжих Лютеин, Зеаксантин болон А аминдэмтэй найрлага.',
+      en: 'Targeted vision support with Lutein and Zeaxanthin to protect eyes from digital blue light strain.',
+    },
+    priceMnt: 96000,
+    servings: '30 days',
+    imageUrl: 'https://cdn.zochil.shop/18a5038b-8673-4107-a8fd-f1816118a4e7.jpg',
+    accent: '#4338CA',
+    benefits: {
+      mn: ['Дэлгэцийн цэнхэр туяанаас хамгаална', 'Нүдний ядаргаа, хуурайшилт багасгана', 'Лютеин + Зеаксантин өндөр тунтай'],
+      en: ['Defends against screen blue light', 'Reduces daily eye fatigue', 'Rich in Lutein & Zeaxanthin'],
+    },
+    inStock: true,
+    rating: 4.9,
+    reviews: 84,
   },
 ];
 

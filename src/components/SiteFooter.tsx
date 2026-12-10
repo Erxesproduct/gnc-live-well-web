@@ -11,7 +11,7 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-[#111317] text-zinc-300">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <div className="mx-auto max-w-[1480px] px-5 py-14 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Col 1: Brand & Contact */}
           <div className="lg:col-span-4">

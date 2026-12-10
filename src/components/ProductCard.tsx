@@ -15,25 +15,25 @@ export function ProductCard({ product }: ProductCardProps) {
   const discount = getDiscountPercent(product);
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-lg">
+    <article className="group flex flex-col overflow-hidden rounded-3xl border border-zinc-200/90 bg-white shadow-xs transition duration-200 hover:-translate-y-1 hover:border-zinc-300 hover:shadow-xl">
       <button
         type="button"
         onClick={() => openProduct(product)}
-        className="relative flex flex-col items-center justify-center bg-[#F7F7F5] p-6 text-left"
+        className="relative flex items-center justify-center bg-white p-6 pb-4 text-left"
       >
         {discount ? (
-          <span className="absolute top-3.5 left-3.5 rounded-full bg-[#D91E2A] px-2.5 py-1 text-[11px] font-extrabold text-white">
+          <span className="absolute top-3.5 left-3.5 z-10 rounded-full bg-[#D91E2A] px-2.5 py-1 text-[11px] font-extrabold text-white shadow-xs">
             -{discount}%
           </span>
         ) : product.badge ? (
-          <span className="absolute top-3.5 left-3.5 rounded-full bg-zinc-950 px-2.5 py-1 text-[10px] font-bold tracking-wide text-white uppercase">
+          <span className="absolute top-3.5 left-3.5 z-10 rounded-full bg-zinc-950 px-2.5 py-1 text-[10px] font-bold tracking-wide text-white uppercase">
             {product.badge[locale]}
           </span>
         ) : null}
         <ProductBottleArt product={product} />
       </button>
 
-      <div className="flex flex-1 flex-col justify-between p-5">
+      <div className="flex flex-1 flex-col justify-between border-t border-zinc-100 bg-zinc-50/40 p-5">
         <div>
           <div className="flex items-center justify-between text-[11px] font-semibold text-zinc-400">
             <span>{product.servings}</span>
@@ -52,7 +52,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <p className="mt-1 text-xs text-zinc-500">{product.subtitle[locale]}</p>
         </div>
 
-        <div className="mt-5 flex items-center justify-between border-t border-zinc-100 pt-4">
+        <div className="mt-5 flex items-center justify-between border-t border-zinc-200/70 pt-4">
           <div>
             <div className="text-lg font-extrabold tabular-nums text-zinc-950">
               {formatMNT(product.priceMnt)}

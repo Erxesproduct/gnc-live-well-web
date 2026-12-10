@@ -24,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="mn" className={inter.variable}>
-      <body className="flex min-h-screen flex-col bg-white text-[#111317] antialiased">
+      <body className="flex min-h-screen flex-col text-[#111317] antialiased">
         <StoreProvider>
           <SiteHeader />
           <div className="flex-1">{children}</div>

@@ -61,7 +61,7 @@ function ProductsContent() {
   }, [validCategory, saleOnly, searchQuery, sortBy]);
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <main className="mx-auto max-w-[1480px] px-5 py-10 sm:px-8 lg:px-10">
       {/* Page Header */}
       <div className="flex flex-col justify-between gap-4 border-b border-zinc-200 pb-6 md:flex-row md:items-end">
         <div>

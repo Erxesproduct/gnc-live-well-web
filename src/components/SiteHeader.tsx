@@ -69,7 +69,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-zinc-200/80 bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+      <div className="mx-auto flex max-w-[1480px] items-center justify-between gap-4 px-5 py-3.5 sm:px-8 lg:px-10">
         {/* Brand */}
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <span className="flex h-9 items-center rounded-xl bg-[#D91E2A] px-3 text-base font-black tracking-wider text-white">
