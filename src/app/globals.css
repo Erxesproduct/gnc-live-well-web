@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-gnc-red: #d91e2a;
+  --color-gnc-red-dark: #b31520;
+  --color-gnc-ink: #111317;
+  --color-gnc-surface: #f7f7f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #111317;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
