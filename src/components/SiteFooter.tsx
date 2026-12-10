@@ -155,7 +155,7 @@ export function SiteFooter() {
               QPay
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-white/5 px-2.5 py-1 font-semibold text-zinc-300">
-              <ReceiptText className="h-3.5 w-3.5 text-emerald-400" />
+              <ReceiptText className="h-3.5 w-3.5 text-[#D91E2A]" />
               eBarimt
             </span>
           </div>

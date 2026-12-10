@@ -15,7 +15,7 @@ export function ProductCard({ product }: ProductCardProps) {
   const discount = getDiscountPercent(product);
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-3xl border border-zinc-200/90 bg-white shadow-xs transition duration-200 hover:-translate-y-1 hover:border-zinc-300 hover:shadow-xl">
+    <article className="group flex flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-xs transition duration-300 hover:-translate-y-1.5 hover:border-zinc-900/30 hover:shadow-xl">
       <button
         type="button"
         onClick={() => openProduct(product)}
@@ -26,19 +26,19 @@ export function ProductCard({ product }: ProductCardProps) {
             -{discount}%
           </span>
         ) : product.badge ? (
-          <span className="absolute top-3.5 left-3.5 z-10 rounded-full bg-zinc-950 px-2.5 py-1 text-[10px] font-bold tracking-wide text-white uppercase">
+          <span className="absolute top-3.5 left-3.5 z-10 rounded-full bg-[#111317] px-2.5 py-1 text-[10px] font-bold tracking-wide text-white uppercase">
             {product.badge[locale]}
           </span>
         ) : null}
         <ProductBottleArt product={product} />
       </button>
 
-      <div className="flex flex-1 flex-col justify-between border-t border-zinc-100 bg-zinc-50/40 p-5">
+      <div className="flex flex-1 flex-col justify-between border-t border-zinc-100 bg-zinc-50/50 p-5">
         <div>
           <div className="flex items-center justify-between text-[11px] font-semibold text-zinc-400">
             <span>{product.servings}</span>
-            <span className="inline-flex items-center gap-1 text-amber-600">
-              <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
+            <span className="inline-flex items-center gap-1 text-zinc-700">
+              <Star className="h-3 w-3 fill-[#D91E2A] text-[#D91E2A]" />
               {product.rating}
             </span>
           </div>
@@ -66,7 +66,7 @@ export function ProductCard({ product }: ProductCardProps) {
           <button
             type="button"
             onClick={() => addToCart(product, 1)}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-zinc-950 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#D91E2A]"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#111317] px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#D91E2A]"
           >
             <Plus className="h-3.5 w-3.5" />
             {locale === 'mn' ? 'Сагслах' : 'Add'}
