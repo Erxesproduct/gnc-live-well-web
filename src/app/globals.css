@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-sans-main), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --color-gnc-red: #d91e2a;
   --color-gnc-red-dark: #b31520;
   --color-gnc-ink: #111317;
